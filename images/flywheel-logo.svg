@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="25mm"
+   height="25mm"
+   viewBox="0 0 25 25"
+   version="1.1"
+   id="svg8"
+   inkscape:version="0.92.1 r"
+   sodipodi:docname="flywheel-logo.svg"
+   inkscape:export-filename="/Users/user/Dropbox/Documents/Indigo/zbus-logo.png"
+   inkscape:export-xdpi="254"
+   inkscape:export-ydpi="254">
+  <defs
+     id="defs2" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="4.65"
+     inkscape:cx="44.763998"
+     inkscape:cy="50.079119"
+     inkscape:document-units="mm"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:window-width="1232"
+     inkscape:window-height="756"
+     inkscape:window-x="48"
+     inkscape:window-y="22"
+     inkscape:window-maximized="0"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     showguides="false" />
+  <metadata
+     id="metadata5">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-5.2582855,-3.9856467)">
+    <circle
+       style="fill:#7031ff;fill-opacity:1;stroke-width:0.35995376"
+       id="path262"
+       cx="17.811283"
+       cy="-16.45471"
+       r="11.716704"
+       transform="scale(1,-1)" />
+    <circle
+       style="fill:#fcffff;fill-opacity:1;stroke-width:0.28909233"
+       id="path262-7"
+       cx="17.812008"
+       cy="-16.453985"
+       r="9.4101229"
+       transform="scale(1,-1)" />
+    <circle
+       style="fill:#ab1dff;fill-opacity:1;stroke:none;stroke-width:0.59404141;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="path262-5"
+       cx="22.678108"
+       cy="2.1546724"
+       r="2.450515"
+       transform="rotate(21.165607)" />
+    <circle
+       r="2.450515"
+       cy="12.400627"
+       cx="16.679672"
+       id="circle4582"
+       style="fill:#ab1dff;fill-opacity:1;stroke-width:0.0752833"
+       transform="rotate(21.165607)" />
+    <circle
+       r="2.450515"
+       cy="12.357956"
+       cx="28.407883"
+       id="circle4582-5"
+       style="fill:#ab1dff;fill-opacity:1;stroke-width:0.0752833"
+       transform="rotate(21.165607)" />
+    <circle
+       style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.16935903;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="path262-5-4"
+       cx="22.664465"
+       cy="2.0286517"
+       r="0.69863284"
+       transform="rotate(21.165607)" />
+    <use
+       x="0"
+       y="0"
+       xlink:href="#path262-5-4"
+       id="use4722"
+       transform="translate(1.8010004,11.788367)"
+       width="100%"
+       height="100%" />
+    <use
+       x="0"
+       y="0"
+       xlink:href="#path262-5-4"
+       id="use4724"
+       transform="translate(-9.3603177,7.4181679)"
+       width="100%"
+       height="100%" />
+    <path
+       style="fill:#7031ff;fill-opacity:1;stroke:#ffffff;stroke-width:0.22;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 22.312762,22.000631 c -0.839785,-0.0621 -3.857654,-0.766352 -5.999844,-1.623819 -2.14219,-0.857467 -4.966049,-2.33017 -5.425668,-2.85034 0.312661,-0.558823 2.366507,-2.637048 4.295703,-4.288785 1.929196,-1.651737 4.687561,-3.17096 5.291781,-3.3689256 0.25506,0.5139746 1.101115,3.6225496 1.42981,5.8360516 0.328695,2.213502 0.502928,5.577853 0.408218,6.295818 -1e-6,5e-6 0,0 0,0 z"
+       id="path3759"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="czczczcc" />
+  </g>
+</svg>
