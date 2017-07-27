@@ -16,7 +16,7 @@
    id="svg8"
    inkscape:version="0.92.1 r"
    sodipodi:docname="flywheel-logo.svg"
-   inkscape:export-filename="/Users/emil/Dropbox/Documents/Indigo/flywheel-logo.png"
+   inkscape:export-filename="/Users/emil/code/flywheel.wiki/images/flywheel-logo.png"
    inkscape:export-xdpi="254"
    inkscape:export-ydpi="254">
   <defs
@@ -29,8 +29,8 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="2.86"
-     inkscape:cx="21.817304"
-     inkscape:cy="36.469418"
+     inkscape:cx="34.012426"
+     inkscape:cy="48.671694"
      inkscape:document-units="mm"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -85,15 +85,15 @@
     <circle
        style="fill:#6a1bfd;fill-opacity:1;stroke:#fbfbfb;stroke-width:0.50287801;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        id="path262-5"
-       cx="20.093506"
-       cy="8.6308384"
+       cx="20.095642"
+       cy="8.6711149"
        transform="rotate(3.0348123)"
        r="2.1930478"
        inkscape:transform-center-x="-1.8981859"
        inkscape:transform-center-y="-6.6587187" />
     <circle
-       cy="17.810711"
-       cx="12.144471"
+       cy="17.707207"
+       cx="12.085672"
        id="circle4582"
        style="fill:#6a1bfd;fill-opacity:1;stroke:#fbfbfb;stroke-width:0.50287801;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        transform="rotate(3.0348123)"
@@ -101,13 +101,55 @@
        inkscape:transform-center-x="6.5257079"
        inkscape:transform-center-y="2.0874361" />
     <circle
-       cy="19.541121"
-       cx="24.284058"
+       cy="19.942106"
+       cx="23.974075"
        id="circle4582-5"
        style="fill:#6a1bfd;fill-opacity:1;stroke:#fbfbfb;stroke-width:0.50287801;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        transform="rotate(3.0348123)"
        r="2.1930478"
        inkscape:transform-center-x="-5.5052408"
        inkscape:transform-center-y="4.4581215" />
+    <circle
+       style="fill:#6a1bfd;fill-opacity:1;stroke:#fbfbfb;stroke-width:0.50287801;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="path262-5-8"
+       cx="25.143885"
+       cy="13.229843"
+       transform="rotate(3.0348123)"
+       r="2.1930478"
+       inkscape:transform-center-x="-1.8981859"
+       inkscape:transform-center-y="-6.6587187" />
+    <circle
+       style="fill:#6a1bfd;fill-opacity:1;stroke:#fbfbfb;stroke-width:0.50287801;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="path262-5-9"
+       cx="17.354557"
+       cy="22.289412"
+       transform="rotate(3.0348123)"
+       r="2.1930478"
+       inkscape:transform-center-x="-1.8981859"
+       inkscape:transform-center-y="-6.6587187" />
+    <circle
+       style="fill:#6a1bfd;fill-opacity:1;stroke:#fbfbfb;stroke-width:0.50287801;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="path262-5-5"
+       cx="13.477073"
+       cy="10.871944"
+       transform="rotate(3.0348123)"
+       r="2.1930478"
+       inkscape:transform-center-x="-1.8981859"
+       inkscape:transform-center-y="-6.6587187" />
+    <path
+       sodipodi:type="star"
+       style="fill:#fdfcff;fill-opacity:1;stroke:#fbfbfb;stroke-width:1.63;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="path1800"
+       sodipodi:sides="6"
+       sodipodi:cx="17.865038"
+       sodipodi:cy="16.342664"
+       sodipodi:r1="1.3943371"
+       sodipodi:r2="1.207531"
+       sodipodi:arg1="-1.3203532"
+       sodipodi:arg2="-0.79675446"
+       inkscape:flatsided="true"
+       inkscape:rounded="0"
+       inkscape:randomized="0"
+       d="m 18.210601,14.991827 0.997078,0.974685 -0.345563,1.350838 -1.342641,0.376152 -0.997078,-0.974685 0.345563,-1.350837 z" />
   </g>
 </svg>
